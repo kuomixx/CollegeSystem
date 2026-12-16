@@ -235,3 +235,11 @@ def group_statistics():
         "average": round(group_average, 2)
     }
 
+def show_all_grades():
+    grades = load_grades()
+
+    if not grades:
+        return []
+
+    return grades
+
